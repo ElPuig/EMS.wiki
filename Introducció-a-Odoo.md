@@ -1,0 +1,1 @@
+Aqui cal explicar què és Odoo i com es relaciona amb l'IMS
