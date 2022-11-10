@@ -1,0 +1,2 @@
+[Introducció a Odoo](https://github.com/ElPuig/IMS/wiki/Introducci%C3%B3-a-Odoo)
+[Instal·lació d'Odoo en un entorn de desenvolupament](https://github.com/ElPuig/IMS/wiki/Instal%C2%B7laci%C3%B3-d'Odoo-en-un-entorn-de-desenvolupament)
