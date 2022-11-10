@@ -1,1 +1,2 @@
-Welcome to the IMS wiki!
+Aquí cal explicar què es IMS
+
