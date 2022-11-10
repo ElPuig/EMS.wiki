@@ -1,0 +1,1 @@
+Aquí cal explicar com instal·lar Odoo a l'ordinador del desenvolupador
