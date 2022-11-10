@@ -1,2 +1,2 @@
-Aquí cal explicar què es IMS
+Aquí cal explicar què és IMS
 
