@@ -6,12 +6,26 @@ La solució consisteix en un conjunt de mòduls per a Odoo, un ERP lliure i tota
 ## Full de ruta
 A continuació s'exposa un llistat d'algunes de les funcionalitats projectades per l'IMS:
 
-- [ ] 1. Gestió del mapa de processos del SGQiMC (Sistema de Gestió de la Qualitat i Millora Continua) segons l'ISO 9001:2015.
+1. SGQiMC (Sistema de Gestió de la Qualitat i Millora Continua) segons l'ISO 9001:2015.
 - [ ] 1.1. Gestió de procediments, inclou seguiment de canvis i aprovació enllaçada a una acta de reunió.
 - [ ] 1.2. Gestió de processos, inclou seguiment de canvis i aprovació enllaçada a una acta de reunió.
 - [ ] 1.3. Gestió d'indicadors, inclou seguiment de canvis i recollida dins l'EPIQ.
 - [ ] 1.4. Visualització del mapa de processos.
-- [ ] 2. Gestió d'actes.
+- [ ] 1.5. Seguiment de no-conformitats i oportunitats de millora.
+- [ ] 1.6. Seguiment d'auditories internes i externes.
+
+2. Gestió d'actes.
 - [ ] 2.1. Seguiment de canvis i temes pendents automàtic en crear una nova acta, a partir de l'acta anterior.
 - [ ] 2.2. Signatura digital d'actes.
+- [ ] 2.3. Escollit plantilla d'acta (equip de millora, reunió, etc.).
+
+3. Gestió de centre.
+- [ ] 3.1. Alumnat matriculat a cada UF.
+- [ ] 3.2. Professorat que imparteix cada UF.
+- [ ] 3.3. Llistat d'assistència i incidències (disciplina).
+- [ ] 3.4. Notes, avaluacions i generació de butlletins.
+
+4. Enquestes
+- [ ] 4.1. Creació i edició d'enquestes per a diferents àmbits (alumnes, professors, PAS, famílies, proveïdors i empreses FCT).
+- [ ] 4.2. Resposta d'enquestes (els alumnes han de poder respondre només sobre les UFs matriculades).
 
