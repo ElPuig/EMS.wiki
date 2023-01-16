@@ -35,6 +35,13 @@ A continuació s'exposa un llistat d'algunes de les funcionalitats projectades p
 - [ ] 5.3. Fitxers adjunts (informes, etc.)
 
 6. Enquestes
-- [ ] 6.1. Creació i edició d'enquestes per a diferents àmbits (alumnes, professors, PAS, famílies, proveïdors i empreses FCT).
+- [ ] 6.1. Creació i edició d'enquestes per a diferents àmbits:
+  - [ ] 6.1.1. Alumnes
+  - [ ] 6.1.2. Professors
+  - [ ] 6.1.3. PAS
+  - [ ] 6.1.4. Famílies
+  - [ ] 6.1.4. Proveïdors
+  - [ ] 6.1.4. Empreses FCT
+
 - [ ] 6.2. Resposta d'enquestes (els alumnes han de poder respondre només sobre les UFs matriculades).
 
