@@ -19,13 +19,22 @@ A continuació s'exposa un llistat d'algunes de les funcionalitats projectades p
 - [ ] 2.2. Signatura digital d'actes.
 - [ ] 2.3. Escollit plantilla d'acta (equip de millora, reunió, etc.).
 
-3. Gestió de centre.
+3. Control d'assistència.
 - [ ] 3.1. Alumnat matriculat a cada UF.
 - [ ] 3.2. Professorat que imparteix cada UF.
-- [ ] 3.3. Llistat d'assistència i incidències (disciplina).
-- [ ] 3.4. Notes, avaluacions i generació de butlletins.
+- [ ] 3.3. Llistat d'assistència i incidències (disciplina + comunicació amb les famílies).
 
-4. Enquestes
-- [ ] 4.1. Creació i edició d'enquestes per a diferents àmbits (alumnes, professors, PAS, famílies, proveïdors i empreses FCT).
-- [ ] 4.2. Resposta d'enquestes (els alumnes han de poder respondre només sobre les UFs matriculades).
+4. Sistema d'avaluació
+- [ ] 4.1. Notes de la UF.
+- [ ] 4.1. Notes ponderades dels MPs.
+- [ ] 4.1. Avaluació, actes i generació de butlletins.
+
+5. Seguiment de l'alumne
+- [ ] 5.1. Fitxa de l'alumne (informació personal, anotacions, etc.).
+- [ ] 5.2. Fitxa de seguiment (traçabilitat curs per curs, en què ha estat matriculat, quins profes va tenir, etc.)
+- [ ] 5.3. Fitxers adjunts (informes, etc.)
+
+6. Enquestes
+- [ ] 6.1. Creació i edició d'enquestes per a diferents àmbits (alumnes, professors, PAS, famílies, proveïdors i empreses FCT).
+- [ ] 6.2. Resposta d'enquestes (els alumnes han de poder respondre només sobre les UFs matriculades).
 
