@@ -26,8 +26,11 @@ A continuació s'exposa un llistat d'algunes de les funcionalitats projectades p
 
 4. Sistema d'avaluació
 - [ ] 4.1. Notes de la UF.
-- [ ] 4.1. Notes ponderades dels MPs.
-- [ ] 4.1. Avaluació, actes i generació de butlletins.
+- [ ] 4.2. Notes ponderades dels MPs.
+- [ ] 4.3. Avaluació, actes i generació de butlletins.
+- [ ] 4.4. Càlcul automàtic de la nota d'una UF en funció d'un càlcul personalitzat.
+- [ ] 4.5. Importació de notes des del Moodle.
+- [ ] 4.6. Publicació automàtica de butlletins al Moodle.
 
 5. Seguiment de l'alumne
 - [ ] 5.1. Fitxa de l'alumne (informació personal, anotacions, etc.).
