@@ -2,6 +2,17 @@
 TODO
 
 # Utils and tricks
+## Icones que fa servir Odoo
+Només cal fer servir el cercador i copiar l'exemple. Odoo fa servir els que acaben en "-o" quan n'hi ha alguna variant (per exemple: "fa fa-trash-o").  
+https://fontawesome.com/v4/icons/  
+
+Exemple: el següent bloc de codi permet afegir un botó per esborrar un ítem
+```
+<a title="Delete" type="delete" href="#" class="we-button.o_delete_btn" role="button">
+   <i class="fa fa-trash-o" aria-hidden="true" />
+</a>
+```
+
 ## Mostrar alertes als usuaris
 Pot resultar útil per a debugar amb Python o simplement per a mostrar alertes als usuaris.
 https://www.cybrosys.com/blog/raising-exceptions-in-the-odoo-15
