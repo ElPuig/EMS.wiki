@@ -36,6 +36,7 @@ A continuació s'exposa un llistat d'algunes de les funcionalitats projectades p
 - [ ] 5.1. Fitxa de l'alumne (informació personal, anotacions, etc.).
 - [ ] 5.2. Fitxa de seguiment (traçabilitat curs per curs, en què ha estat matriculat, quins profes va tenir, etc.)
 - [ ] 5.3. Fitxers adjunts (informes, etc.)
+- [ ] 5.4. Gestió i digitalització dels procediments associats a programes de mobilitat com Erasmus+
 
 6. Enquestes
 - [ ] 6.1. Creació i edició d'enquestes per a diferents àmbits:
